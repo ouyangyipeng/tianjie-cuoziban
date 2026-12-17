@@ -1,0 +1,419 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>天界错字办 · 人间所有荒诞，都是天上打错了一个字</title>
+  <meta name="description" content="《天界错字办》——一个关于偏旁、错字与人间的原创互动解谜故事。换一枚偏旁，把荒诞改回日常。">
+  <meta name="theme-color" content="#102722">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='8' fill='%23b93a2b'/%3E%3Ctext x='32' y='47' font-size='44' text-anchor='middle' fill='%23f8eedb' font-family='serif'%3E错%3C/text%3E%3C/svg%3E">
+  <link rel="preload" href="assets/fonts/MaShanZheng-Regular.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="app" data-phase="title">
+
+  <!-- ══════════════ 标题 ══════════════ -->
+  <section id="screen-title" class="screen title-screen" data-testid="title-screen">
+    <div class="title-bg" aria-hidden="true"></div>
+    <div class="title-fog" aria-hidden="true"></div>
+    <header class="title-top">
+      <div class="brand brand--light">
+        <span class="brand-seal">错</span>
+        <div class="brand-text"><span class="brand-cn">天界印刷厂</span><span class="brand-en">CELESTIAL PRINTING HOUSE</span></div>
+      </div>
+      <div class="title-top-right">
+<span class="title-night">第 0404 号夜班 · 连夜开审</span>
+        <button class="icon-btn icon-btn--light" id="title-mute" data-testid="mute-btn" aria-label="开关声音"></button>
+      </div>
+    </header>
+    <div class="title-hero">
+      <div class="title-copy">
+        <p class="title-kicker"><span class="rule-dot"></span>天命底稿 · 夜班急件 · 人间荒诞源头</p>
+        <div class="title-lockup">
+          <h1 class="title-main">天界<span class="title-main-accent">错字</span>办</h1>
+<div class="title-seal" aria-hidden="true"><span>连夜</span><span>开审</span></div>
+        </div>
+        <p class="title-en">THE CELESTIAL ERRATA OFFICE</p>
+        <p class="title-tagline">人间所有荒诞，<br>都是天上打错了<span>一个字</span>。</p>
+        <p class="title-desc">你是错字办夜班新人，握着一盘偏旁活字、一枚朱砂印。<br>天上写错什么，人间就荒唐什么——把那个字，改回来。</p>
+        <div class="title-actions">
+          <button class="btn btn-primary" id="btn-start" data-testid="start-btn">
+            <span id="btn-start-label">入夜当班</span>
+            <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <button class="btn btn-ghost" id="btn-title-archive" data-testid="title-archive">翻翻错字档案</button>
+        </div>
+        <div class="title-meta">
+          <span>原创互动小说</span><i></i><span>偏旁解谜</span><i></i><span>约 15 分钟</span><i></i><span>八件工单 · 两种人间</span>
+        </div>
+        <div class="title-save" id="title-save-note"></div>
+      </div>
+      <div class="title-visual" aria-hidden="true">
+        <div class="peek-back peek-back--two"></div>
+        <div class="peek-back peek-back--one"></div>
+        <div class="case-peek">
+          <div class="case-peek-top"><span>今夜第一件急件</span><span>No. 0417</span></div>
+          <div class="case-peek-img"><img src="assets/images/0417-before.webp" alt=""></div>
+          <div class="case-peek-body"><h2>浪漫过头</h2><p>天降玫瑰，全镇无法晾衣。</p></div>
+          <span class="seal-stamp case-peek-seal">急件</span>
+        </div>
+        <div class="title-quote-card"><span class="quote-mark">“</span>字错了，日子还能改回来；<br>人要是不敢改，那才真完了。<small>—— 老编</small></div>
+        <div class="title-vertical">三更灯火五更鸡 · 正是校字好时辰</div>
+      </div>
+    </div>
+    <footer class="title-foot">
+      <span>天界印刷厂 · 错字办 出品</span>
+      <span class="title-foot-mid">真迹人间 · 错落有致</span>
+<span>v1.0 · 连夜开审</span>
+    </footer>
+  </section>
+
+  <!-- ══════════════ 序幕 ══════════════ -->
+  <section id="screen-cinema" class="screen cinema-screen" hidden>
+    <div class="cinema-bg" aria-hidden="true"></div>
+    <header class="cinema-top">
+      <div class="brand brand--light brand--small">
+        <span class="brand-seal">错</span>
+        <div class="brand-text"><span class="brand-cn">天界印刷厂</span><span class="brand-en">CELESTIAL PRINTING HOUSE</span></div>
+      </div>
+      <div class="cinema-top-right">
+        <button class="icon-btn icon-btn--light" id="cinema-mute" data-testid="mute-btn" aria-label="开关声音"></button>
+        <button class="btn-text" id="cinema-skip" data-testid="cinema-skip">跳过序幕 →</button>
+      </div>
+    </header>
+    <div class="cinema-frame">
+      <div class="cinema-video-wrap">
+        <video id="intro-video" src="assets/media/intro.mp4" muted loop playsinline preload="auto"></video>
+        <div class="cinema-vignette" aria-hidden="true"></div>
+        <div class="cinema-plate"><span>天界印刷厂 · 夜间放映</span><small>第 一 卷 · 入 夜</small></div>
+      </div>
+    </div>
+    <div class="cinema-editor" aria-hidden="true"><img src="assets/images/editor.png" alt=""></div>
+    <div class="cinema-dialogue">
+      <div class="cinema-line">
+        <span class="speaker-speaker" id="cinema-speaker" data-testid="cinema-speaker">老编</span>
+        <p id="cinema-text" data-testid="cinema-text"></p>
+      </div>
+      <div class="cinema-controls">
+        <div class="cinema-dots" id="cinema-dots"></div>
+        <button class="btn btn-gold" id="cinema-next" data-testid="cinema-next">
+          <span id="cinema-next-label">继续听</span>
+          <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════ 当班 ══════════════ -->
+  <section id="screen-game" class="screen game-screen" hidden data-testid="game-screen">
+    <header class="topbar">
+      <div class="brand brand--light brand--compact">
+        <span class="brand-seal">错</span>
+        <div class="brand-text"><span class="brand-cn">天界错字办</span><span class="brand-en">THE CELESTIAL ERRATA OFFICE</span></div>
+      </div>
+      <div class="topbar-progress">
+        <span class="topbar-case-kicker" id="topbar-case-kicker">第 1 / 8 件急件</span>
+        <div class="progress-track"><div class="progress-fill" id="progress-fill"></div></div>
+        <span class="topbar-case-title" id="topbar-case-title">浪漫过头</span>
+      </div>
+      <div class="topbar-stats">
+        <div class="stat-chip" title="每换错一次偏旁，离谱指数 +1。错得越离谱，越值得收藏。"><span class="stat-label">离谱指数</span><strong id="wrong-count" data-testid="wrong-count">0</strong></div>
+        <div class="stat-chip" title="向老编讨教过的提示层数。"><span class="stat-label">讨教</span><strong id="hint-count" data-testid="hint-count">0</strong></div>
+        <button class="icon-btn" id="game-mute" data-testid="mute-btn" aria-label="开关声音"></button>
+        <button class="btn-ink" id="btn-archive" data-testid="open-archive">
+          <svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><path d="M5 4h11a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3V4Zm3 5h8M8 13h8M8 17h5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+          错字档案
+        </button>
+        <button class="icon-btn" id="btn-help" data-testid="open-help" aria-label="怎么校对">?</button>
+      </div>
+    </header>
+
+    <div class="workspace">
+      <aside class="docket-rail" aria-label="今夜急件列表">
+        <div class="rail-head">
+          <span class="rail-kicker">TONIGHT'S DOCKET</span>
+          <h2>今夜急件</h2>
+          <span class="rail-count" id="rail-count">0 / 8 校毕</span>
+        </div>
+        <div class="docket-list" id="docket-list"></div>
+        <div class="rail-foot">
+          <span class="rail-seal">印</span>
+          <p>天命底稿，一字千金。<br>错字归你，人间归我们。</p>
+        </div>
+      </aside>
+
+      <section class="center-stage" id="center-stage">
+        <div class="case-heading">
+          <div class="case-heading-left">
+            <div class="case-meta"><span id="case-order">第一件急件</span><i></i><span id="case-location">江南 · 青石镇</span><i></i><span id="case-time">酉时三刻</span></div>
+            <h1 id="case-title" data-testid="case-title">浪漫过头</h1>
+          </div>
+          <div class="case-heading-right">
+            <span class="case-tagline" id="case-tagline">天降玫瑰，全镇无法晾衣</span>
+            <span class="case-docket-no" id="case-docket-no">天命底稿 · No. 0417</span>
+          </div>
+        </div>
+
+        <article class="manuscript" id="manuscript" aria-label="天命底稿">
+          <div class="manuscript-head">
+            <span class="manuscript-imprint">天界印刷厂 · 天命底稿</span>
+            <span class="manuscript-id" id="manuscript-id">卷宗 No. 0417 · 夜班底稿</span>
+          </div>
+          <div class="manuscript-rule"><span></span><i>◆</i><span></span></div>
+          <div class="sentence" id="sentence" data-testid="sentence"></div>
+          <div class="tray-slot" id="tray-slot">
+            <!-- 活字盘由此处弹出（JS 注入） -->
+          </div>
+          <div class="manuscript-foot">
+            <span class="manuscript-note">改字不改意，换旁不换心。</span>
+            <span class="manuscript-pagination" id="manuscript-pagination">底稿第 1 页 · 共 1 页</span>
+          </div>
+          <span class="manuscript-watermark" aria-hidden="true">校</span>
+        </article>
+
+        <div class="understage">
+          <div class="scene-snapshot">
+            <div class="snapshot-img"><img id="snapshot-img" alt=""></div>
+            <div class="snapshot-text">
+              <span class="snapshot-label" id="snapshot-label">现场留影 · 校准前</span>
+              <p id="snapshot-caption"></p>
+            </div>
+          </div>
+          <div class="stage-tip">
+            <span class="tip-key">校字诀</span>
+            <p id="stage-tip-text">点一点不对劲的字，给它换枚偏旁。</p>
+          </div>
+        </div>
+      </section>
+
+      <aside class="inspector" aria-label="老编与提示">
+        <div class="editor-card">
+          <div class="editor-halo" aria-hidden="true"></div>
+          <div class="editor-portrait">
+            <img src="assets/images/editor.png" alt="老编——错字办掌灯人">
+            <div class="editor-nameplate"><span>老编</span><small>掌灯四百年 · 错字办</small></div>
+          </div>
+          <div class="bubble-wrap" id="bubble-wrap">
+            <span class="bubble-tag" id="editor-speaker" data-testid="editor-speaker">老编</span>
+            <p class="editor-bubble" id="editor-text" data-testid="editor-text" aria-live="polite">……</p>
+            <span class="bubble-tail" aria-hidden="true"></span>
+          </div>
+        </div>
+        <div class="hint-card">
+          <div class="hint-head"><h3>老编的提示</h3><span id="hint-progress">尚未讨教</span></div>
+          <div class="hint-buttons">
+            <button class="hint-btn" data-hint="0" data-testid="hint-1"><span class="hint-num">壹</span><span>打个谜语</span></button>
+            <button class="hint-btn" data-hint="1" data-testid="hint-2"><span class="hint-num">贰</span><span>指个方位</span></button>
+            <button class="hint-btn" data-hint="2" data-testid="hint-3"><span class="hint-num">叁</span><span>说出答案</span></button>
+          </div>
+          <div class="hint-display" id="hint-display"><p>卡住了？向老编讨一句提点。<br>谜语只管猜，答案只管改。</p></div>
+        </div>
+        <div class="case-progress-card">
+          <div class="case-progress-head"><span>本件校对进度</span><strong id="case-progress-text">0 / 1</strong></div>
+          <div class="case-pips" id="case-pips"></div>
+          <p class="case-progress-note" id="case-progress-note">找到那个不对劲的字。</p>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ══════════════ 结局 ══════════════ -->
+  <section id="screen-ending" class="screen ending-screen" data-ending="true" hidden data-testid="ending-screen">
+    <div class="ending-bg" id="ending-bg" aria-hidden="true"></div>
+    <div class="ending-vignette" aria-hidden="true"></div>
+    <header class="ending-top">
+      <div class="brand brand--light brand--small">
+        <span class="brand-seal">错</span>
+        <div class="brand-text"><span class="brand-cn">天界印刷厂</span><span class="brand-en">CELESTIAL PRINTING HOUSE</span></div>
+      </div>
+      <div class="ending-top-right">
+        <span class="ending-kicker-top" id="ending-kicker-top">真结局 · TRUE END</span>
+        <button class="icon-btn icon-btn--light" id="ending-mute" data-testid="mute-btn" aria-label="开关声音"></button>
+      </div>
+    </header>
+    <div class="ending-cinema" id="ending-cinema">
+      <div class="ending-caption-wrap">
+        <span class="ending-speaker" id="ending-speaker" data-testid="ending-speaker">旁白</span>
+        <p class="ending-line" id="ending-line" data-testid="ending-line"></p>
+        <div class="ending-dots" id="ending-dots"></div>
+        <button class="btn-text btn-text--light" id="ending-skip" data-testid="ending-skip">跳过演出 →</button>
+      </div>
+    </div>
+    <div class="ending-summary" id="ending-summary" hidden>
+      <span class="ending-summary-kicker" id="ending-kicker"></span>
+      <div class="ending-title-wrap">
+        <h1 id="ending-title"></h1>
+        <span class="ending-seal seal-stamp" id="ending-seal"></span>
+      </div>
+      <p class="ending-subtitle" id="ending-subtitle"></p>
+      <p class="ending-text" id="ending-text"></p>
+      <div class="ending-stats" id="ending-stats"></div>
+      <div class="ending-actions" id="ending-actions"></div>
+      <p class="ending-footnote" id="ending-footnote"></p>
+    </div>
+  </section>
+
+  <!-- ══════════════ 工单投递 ══════════════ -->
+  <div class="modal-layer" id="brief-modal" hidden role="dialog" aria-modal="true" aria-labelledby="brief-title">
+    <div class="modal-card brief-card">
+      <div class="brief-aside">
+        <div class="brief-number"><small>今夜急件</small><span id="brief-order">01</span><em>/ 08</em></div>
+        <div class="brief-meta" id="brief-meta"></div>
+        <h2 id="brief-title" data-testid="brief-title"></h2>
+        <p class="brief-tagline" id="brief-tagline"></p>
+        <div class="witness-card">
+          <span class="witness-label">民间来函 · 人证</span>
+          <p class="witness-quote" id="brief-witness"></p>
+          <span class="witness-who" id="brief-witness-who"></span>
+        </div>
+        <div class="brief-seal seal-stamp" aria-hidden="true">急件</div>
+      </div>
+      <div class="brief-main">
+        <div class="brief-head"><span>天界印刷厂 · 错字办</span><span id="brief-log-label">工单递送记录</span></div>
+        <div class="brief-lines" id="brief-lines"></div>
+        <div class="brief-foot">
+          <div class="brief-dots" id="brief-dots"></div>
+          <button class="btn btn-primary" id="brief-next" data-testid="brief-next"><span id="brief-next-label">展开下一句</span><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ══════════════ 校毕 ══════════════ -->
+  <div class="modal-layer" id="success-modal" hidden role="dialog" aria-modal="true" aria-labelledby="success-title">
+    <div class="modal-card success-card">
+      <div class="success-head">
+        <div>
+          <span class="success-kicker" id="success-kicker">第 1 / 8 号工单 · 校准完成</span>
+          <h2 id="success-title">底稿归位，人间回正</h2>
+        </div>
+        <span class="success-seal seal-stamp" id="success-seal">校毕</span>
+      </div>
+      <div class="compare-wrap">
+        <div class="compare" id="compare">
+          <img class="compare-after" id="compare-after" alt="">
+          <div class="compare-before-clip" id="compare-before-clip"><img id="compare-before" alt=""></div>
+          <div class="compare-divider" id="compare-divider"><span class="compare-knob">⇔</span></div>
+          <span class="compare-label compare-label--before">校准前</span>
+          <span class="compare-label compare-label--after">校准后</span>
+        </div>
+        <input type="range" id="compare-range" class="compare-range" min="0" max="100" value="52" aria-label="拖动查看校准前后对比">
+      </div>
+      <p class="success-caption" id="success-caption"></p>
+      <div class="success-body">
+        <div class="lexicon-card">
+          <div class="lexicon-head"><span>天界错字档案</span><span>新增词条 · 第 <b id="lexicon-no">1</b> 条</span></div>
+          <div class="lexicon-words">
+            <div class="lexicon-word lexicon-word--old"><small>误笔原词</small><span id="lexicon-old">情天</span></div>
+            <span class="lexicon-arrow">→</span>
+            <div class="lexicon-word lexicon-word--new"><small>校准正字</small><span id="lexicon-new">晴天</span></div>
+          </div>
+          <p class="lexicon-def" id="lexicon-def"></p>
+          <p class="lexicon-note" id="lexicon-note"></p>
+        </div>
+        <div class="success-transcript" id="success-transcript" aria-live="polite"></div>
+      </div>
+      <div class="success-foot">
+        <span class="success-foot-note">每一次落印，人间都会记得。</span>
+        <button class="btn btn-primary" id="success-next" data-testid="success-next"><span id="success-next-label">收下词条 · 下一件</span><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ══════════════ 终审确认 ══════════════ -->
+  <div class="modal-layer" id="confirm-modal" hidden role="dialog" aria-modal="true" aria-labelledby="confirm-title">
+    <div class="modal-card confirm-card">
+      <span class="confirm-kicker">天机 · 终审提示</span>
+      <h2 id="confirm-title">按天机终稿盖印？</h2>
+      <p id="confirm-body"></p>
+      <div class="confirm-actions">
+        <button class="btn btn-ghost-dark" id="confirm-cancel" data-testid="seal-cancel">再想想</button>
+        <button class="btn btn-seal" id="confirm-ok" data-testid="seal-confirm">落下终稿印</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ══════════════ 错字档案 ══════════════ -->
+  <div class="modal-layer" id="archive-modal" hidden role="dialog" aria-modal="true" aria-labelledby="archive-title">
+    <div class="modal-card archive-card">
+      <header class="archive-head">
+        <div>
+          <span class="archive-kicker">CELESTIAL ERRATA ARCHIVE</span>
+          <h2 id="archive-title">天界错字档案</h2>
+        </div>
+        <div class="archive-head-right">
+          <span class="archive-sub">错字归你，人间归我们。</span>
+          <button class="modal-close" id="archive-close" data-testid="archive-close" aria-label="合上档案">×</button>
+        </div>
+      </header>
+      <nav class="archive-tabs" role="tablist">
+        <button class="archive-tab is-active" id="archive-tab-entries" data-tab="entries" role="tab" aria-selected="true" aria-controls="archive-panel-entries" tabindex="0"><span>错字词条</span><b id="tab-count-entries">0 / 8</b></button>
+        <button class="archive-tab" id="archive-tab-variants" data-tab="variants" role="tab" aria-selected="false" aria-controls="archive-panel-variants" tabindex="-1"><span>歧笔图鉴</span><b id="tab-count-variants">0 / 18</b></button>
+        <button class="archive-tab" id="archive-tab-endings" data-tab="endings" role="tab" aria-selected="false" aria-controls="archive-panel-endings" tabindex="-1"><span>人间结局</span><b id="tab-count-endings">0 / 2</b></button>
+      </nav>
+      <div class="archive-content" id="archive-content"></div>
+      <footer class="archive-foot">
+        <span id="archive-footer-note">进度会自动保存在本机。</span>
+        <button class="btn-text btn-text--danger" id="btn-reset-progress">清空存档 · 重新当班</button>
+      </footer>
+    </div>
+  </div>
+
+  <!-- ══════════════ 怎么校对 ══════════════ -->
+  <div class="modal-layer" id="help-modal" hidden role="dialog" aria-modal="true" aria-labelledby="help-title">
+    <div class="modal-card help-card">
+      <button class="modal-close" id="help-close" data-testid="help-close" aria-label="合上说明书">×</button>
+      <span class="archive-kicker">HOW TO PROOF</span>
+      <h2 id="help-title">新来的，看这一页就够</h2>
+      <div class="help-steps">
+        <div class="help-step"><span class="help-num">一</span><h3>找出作祟的字</h3><p>天命底稿写什么，人间就照办什么。点一点句子里的字，找找哪一个不合常理。</p></div>
+        <div class="help-step"><span class="help-num">二</span><h3>换一枚偏旁活字</h3><p>选中可疑的字，从活字盘里挑个偏旁：点一下，或拖到字上。换对了盖印校毕。</p></div>
+        <div class="help-step"><span class="help-num">三</span><h3>把离谱变成收藏</h3><p>换错也不打紧——每次歧笔都会触发一条荒诞异象，然后自动收回，并永久收入《歧笔图鉴》。</p></div>
+        <div class="help-step"><span class="help-num">四</span><h3>终审台，由你落印</h3><p>最后一枚朱砂印落向何处，人间便走向哪一种模样。本作有<b>两种结局</b>，都能在档案里回看。</p></div>
+      </div>
+      <div class="help-keyrow">
+        <span><kbd>点击</kbd> 选字 / 选偏旁</span><span><kbd>拖拽</kbd> 把偏旁拖到字上</span><span><kbd>1</kbd>–<kbd>4</kbd> 选活字</span><span><kbd>Esc</kbd> 合上活字盘</span>
+      </div>
+      <p class="help-note">没有倒计时，没有失败重来。每处错字可讨三级提示；错得越多，离谱指数越高。进度自动保存在本机。</p>
+      <button class="btn btn-primary" id="help-start">知道了，去校字</button>
+    </div>
+  </div>
+
+  <!-- ══════════════ 夜班鉴定书 ══════════════ -->
+  <div class="modal-layer" id="report-modal" hidden role="dialog" aria-modal="true" aria-labelledby="report-title">
+    <div class="modal-card report-card">
+      <button class="modal-close" id="report-close" data-testid="report-close" aria-label="合上鉴定书">×</button>
+      <div class="report-head">
+        <div><span class="archive-kicker">NIGHT SHIFT CERTIFICATE</span><h2 id="report-title">你的夜班鉴定书</h2></div>
+        <p>盖着错字办朱砂印的正式留念。<br>可下载为高清 PNG，存进你的设备里。</p>
+      </div>
+      <div class="report-preview-wrap"><img id="report-preview" data-testid="report-preview" alt="天界错字办夜班鉴定书"></div>
+      <div class="report-actions">
+        <button class="btn btn-primary" id="report-download" data-testid="report-download">保存鉴定书 PNG</button>
+        <button class="btn btn-ghost-dark" id="report-close-btn" data-testid="report-close-btn">收好，回结局总览</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ══════════════ 异象 ══════════════ -->
+  <div id="spectacle" class="spectacle" hidden aria-live="polite">
+    <div class="fx-vignette" aria-hidden="true"></div>
+    <div class="fx-glyph" id="fx-glyph" aria-hidden="true">睛</div>
+    <div class="fx-particles" id="fx-particles" aria-hidden="true"></div>
+    <div class="fx-banner" role="status">
+      <div class="fx-banner-top"><span class="fx-tag" id="fx-tag">异象分支 · 已收入歧笔图鉴</span><span class="fx-index" id="fx-index"></span></div>
+      <h2 id="fx-title">老天开眼</h2>
+      <p id="fx-text"></p>
+      <div class="fx-banner-foot">
+        <span class="fx-quip" id="fx-quip"></span>
+        <button class="btn btn-light" id="fx-rollback" data-testid="fx-rollback">收回异象</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>

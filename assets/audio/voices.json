@@ -1,0 +1,330 @@
+{
+  "intro-1": {
+    "file": "assets/audio/voices/intro-1.mp3",
+    "speaker": "old",
+    "voiceId": "qwen-audio-3.0-tts-plus-longlingzhixing",
+    "text": "新来的？坐。这里是天界印刷厂，错字办。人间所有的荒诞，都是这上头打错了一个字。",
+    "duration": 12.38,
+    "bytes": 247771
+  },
+  "intro-2": {
+    "file": "assets/audio/voices/intro-2.mp3",
+    "speaker": "old",
+    "voiceId": "qwen-audio-3.0-tts-plus-longlingzhixing",
+    "text": "你的活儿不难：找到错字，给它换个偏旁。字对了，人间就顺了。",
+    "duration": 9.82,
+    "bytes": 196411
+  },
+  "intro-3": {
+    "file": "assets/audio/voices/intro-3.mp3",
+    "speaker": "old",
+    "voiceId": "qwen-audio-3.0-tts-plus-longlingzhixing",
+    "text": "别怕手生。字错了，日子还能改回来；人要是不敢改，那才真完了。",
+    "duration": 9.82,
+    "bytes": 196411
+  },
+  "c0417-in-1": {
+    "file": "assets/audio/voices/c0417-in-1.mp3",
+    "speaker": "old",
+    "voiceId": "qwen-audio-3.0-tts-plus-longlingzhixing",
+    "text": "新来的，先拿这件练手。江南青石镇，有人投诉天上下玫瑰雨，下得全镇没法晾被子。",
+    "duration": 13.34,
+    "bytes": 266971
+  },
+  "c0417-in-2": {
+    "file": "assets/audio/voices/c0417-in-2.mp3",
+    "speaker": "old",
+    "voiceId": "qwen-audio-3.0-tts-plus-longlingzhixing",
+    "text": "瞧瞧底稿：『今天天情很好』。天要是谈起恋爱来，可比人难哄。找到那个不对劲的字，给它换个偏旁。",
+    "duration": 14.06,
+    "bytes": 281371
+  },
+  "c0417-out-1": {
+    "file": "assets/audio/voices/c0417-out-1.mp3",
+    "speaker": "old",
+    "voiceId": "qwen-audio-3.0-tts-plus-longlingzhixing",
+    "text": "『情』换成日字旁，就是『晴』。天晴了，被子干了，云也散了——这才叫天公作美。",
+    "duration": 14.06,
+    "bytes": 281371
+  },
+  "c0417-out-2": {
+    "file": "assets/audio/voices/c0417-out-2.mp3",
+    "speaker": "tian",
+    "voiceId": "qwen-audio-3.0-tts-plus-longhongfuxiu",
+    "text": "第 1 号校准完成。人间尴尬指数回落。『零差错协议』筹备进度：12.5%。",
+    "duration": 7.25,
+    "bytes": 145051
+  },
+  "c0902-in-1": {
+    "file": "assets/audio/voices/c0902-in-1.mp3",
+    "speaker": "old",
+    "voiceId": "qwen-audio-3.0-tts-plus-longlingzhixing",
+    "text": "第二件，北方馒头巷。天上掉下拳头大的『饱子』，把王大爷砸得饱嗝打个不停。",
+    "duration": 11.9,
+    "bytes": 238171
+  },
+  "c0902-in-2": {
+    "file": "assets/audio/voices/c0902-in-2.mp3",
+    "speaker": "old",
+    "voiceId": "qwen-audio-3.0-tts-plus-longlingzhixing",
+    "text": "『饱』字旁边是食字旁，一看就管饭。可天上掉下来的不该是饭，是——你想想，什么才能从云里落下来？",
+    "duration": 16.3,
+    "bytes": 326011
+  },
+  "c0902-out-1": {
+    "file": "assets/audio/voices/c0902-out-1.mp3",
+    "speaker": "old",
+    "voiceId": "qwen-audio-3.0-tts-plus-longlingzhixing",
+    "text": "换上雨字头，『饱』就成了『雹』。包子回蒸笼，冰雹归云层，王大爷这叫一个舒坦。",
+    "duration": 11.26,
+    "bytes": 225211
+  },
+  "c0902-out-2": {
+    "file": "assets/audio/voices/c0902-out-2.mp3",
+    "speaker": "tian",
+    "voiceId": "qwen-audio-3.0-tts-plus-longhongfuxiu",
+    "text": "第 2 号校准完成。碳水化合物已从降水清单中移除。『零差错协议』筹备进度：25%。",
+    "duration": 8.62,
+    "bytes": 172411
+  },
+  "c1128-in-1": {
+    "file": "assets/audio/voices/c1128-in-1.mp3",
+    "speaker": "old",
+    "voiceId": "qwen-audio-3.0-tts-plus-longlingzhixing",
+    "text": "这件有点吵。回水湾的河不知怎么变成了姓何的小伙子，正坐在河床里哭呢。",
+    "duration": 9.89,
+    "bytes": 197851
+  },
+  "c1128-in-2": {
+    "file": "assets/audio/voices/c1128-in-2.mp3",
+    "speaker": "old",
+    "voiceId": "qwen-audio-3.0-tts-plus-longlingzhixing",
+    "text": "看看底稿——『村口的小何又发大水了』。人哭成这样，得给他改个身份。你瞧，什么字天生就带着水？",
+    "duration": 14.93,
+    "bytes": 298651
+  },
+  "c1128-out-1": {
+    "file": "assets/audio/voices/c1128-out-1.mp3",
+    "speaker": "old",
+    "voiceId": "qwen-audio-3.0-tts-plus-longlingzhixing",
+    "text": "三点水一换上，小何又变回小河。人家这是正常的桃花汛，不是哭出来的。你听，水声多轻。",
+    "duration": 14.69,
+    "bytes": 293851
+  },
+  "c1128-out-2": {
+    "file": "assets/audio/voices/c1128-out-2.mp3",
+    "speaker": "tian",
+    "voiceId": "qwen-audio-3.0-tts-plus-longhongfuxiu",
+    "text": "第 3 号校准完成。人类情绪样本『嚎哭』已归档。『零差错协议』筹备进度：37.5%。",
+    "duration": 8.3,
+    "bytes": 166171
+  },
+  "c1337-in-1": {
+    "file": "assets/audio/voices/c1337-in-1.mp3",
+    "speaker": "old",
+    "voiceId": "qwen-audio-3.0-tts-plus-longlingzhixing",
+    "text": "麦浪村，秋收。田里长满了金黄的『狼』——对，活的，还冲人摇尾巴。",
+    "duration": 10.3,
+    "bytes": 206011
+  },
+  "c1337-in-2": {
+    "file": "assets/audio/voices/c1337-in-2.mp3",
+    "speaker": "old",
+    "voiceId": "qwen-audio-3.0-tts-plus-longlingzhixing",
+    "text": "狼吃肉，可它也惦记庄稼人的心血。给它换一个能让全村吃饱的偏旁，这回得从米字辈里找。",
+    "duration": 14.14,
+    "bytes": 282811
+  },
+  "c1337-out-1": {
+    "file": "assets/audio/voices/c1337-out-1.mp3",
+    "speaker": "old",
+    "voiceId": "qwen-audio-3.0-tts-plus-longlingzhixing",
+    "text": "米字旁一换，『狼』成了『粮』。瞧这麦穗沉的——狼群总算肯老老实实进粮仓了，以另一种形式。",
+    "duration": 12.53,
+    "bytes": 250651
+  },
+  "c1337-out-2": {
+    "file": "assets/audio/voices/c1337-out-2.mp3",
+    "speaker": "tian",
+    "voiceId": "qwen-audio-3.0-tts-plus-longhongfuxiu",
+    "text": "第 4 号校准完成。田野蛋白质含量恢复正常。『零差错协议』筹备进度：50%。",
+    "duration": 7.97,
+    "bytes": 159451
+  },
+  "c1555-in-1": {
+    "file": "assets/audio/voices/c1555-in-1.mp3",
+    "speaker": "old",
+    "voiceId": "qwen-audio-3.0-tts-plus-longlingzhixing",
+    "text": "槐安路出了对活宝。西街铁匠铺在『治炼宝剑』，东街回春堂在『冶疗病人』——一个把火浇灭，一个把药炉烧穿。",
+    "duration": 13.66,
+    "bytes": 273211
+  },
+  "c1555-in-2": {
+    "file": "assets/audio/voices/c1555-in-2.mp3",
+    "speaker": "old",
+    "voiceId": "qwen-audio-3.0-tts-plus-longlingzhixing",
+    "text": "这单有两处错字，字都是『台』字辈。记住了：炉火要旺，得用两点水；汤药要煎，才用三点水。",
+    "duration": 16.78,
+    "bytes": 335611
+  },
+  "c1555-out-1": {
+    "file": "assets/audio/voices/c1555-out-1.mp3",
+    "speaker": "old",
+    "voiceId": "qwen-audio-3.0-tts-plus-longlingzhixing",
+    "text": "冶铁的归冶铁，治病的归治病。两滴水各回各家，槐安路今晚总算不用打水仗了。",
+    "duration": 11.81,
+    "bytes": 236251
+  },
+  "c1555-out-2": {
+    "file": "assets/audio/voices/c1555-out-2.mp3",
+    "speaker": "tian",
+    "voiceId": "qwen-audio-3.0-tts-plus-longhongfuxiu",
+    "text": "第 5 号双字校准完成。错字办今夜首次超额完成指标。『零差错协议』筹备进度：62.5%。",
+    "duration": 8.93,
+    "bytes": 178651
+  },
+  "c1877-in-1": {
+    "file": "assets/audio/voices/c1877-in-1.mp3",
+    "speaker": "old",
+    "voiceId": "qwen-audio-3.0-tts-plus-longlingzhixing",
+    "text": "云梦泽的荷叶塘，夏夜。满塘一片『娃声』，村民以为在连夜开家长会，吓得没人敢去。",
+    "duration": 12.46,
+    "bytes": 249211
+  },
+  "c1877-in-2": {
+    "file": "assets/audio/voices/c1877-in-2.mp3",
+    "speaker": "old",
+    "voiceId": "qwen-audio-3.0-tts-plus-longlingzhixing",
+    "text": "你听听，那哪是娃娃在闹啊。水边的夏夜，原该是谁在呱呱叫？给『娃』换个虫字旁，让它露原形。",
+    "duration": 17.74,
+    "bytes": 354811
+  },
+  "c1877-out-1": {
+    "file": "assets/audio/voices/c1877-out-1.mp3",
+    "speaker": "old",
+    "voiceId": "qwen-audio-3.0-tts-plus-longlingzhixing",
+    "text": "虫字旁一换，『娃』成了『蛙』。你听这蛙声，多齐整——比家长会热闹，也比家长会省心。",
+    "duration": 17.09,
+    "bytes": 341851
+  },
+  "c1877-out-2": {
+    "file": "assets/audio/voices/c1877-out-2.mp3",
+    "speaker": "tian",
+    "voiceId": "qwen-audio-3.0-tts-plus-longhongfuxiu",
+    "text": "第 6 号校准完成。噪声污染解除。备注：天机无法理解『家长会』的恐惧等级。『零差错协议』筹备进度：75%。",
+    "duration": 11.9,
+    "bytes": 238171
+  },
+  "c2001-in-1": {
+    "file": "assets/audio/voices/c2001-in-1.mp3",
+    "speaker": "old",
+    "voiceId": "qwen-audio-3.0-tts-plus-longlingzhixing",
+    "text": "临海市，今晚这座城市太『诚实』了。红绿灯把自己的灯色偏好全交代了，写字楼玻璃直播老板摸鱼，连路灯都在排队交代问题。",
+    "duration": 18.7,
+    "bytes": 374011
+  },
+  "c2001-in-2": {
+    "file": "assets/audio/voices/c2001-in-2.mp3",
+    "speaker": "old",
+    "voiceId": "qwen-audio-3.0-tts-plus-longlingzhixing",
+    "text": "『诚市』这词儿太有良心，当不得城市。把言字旁换成提土旁——一座城，得先有地方让人安安稳稳地住着。",
+    "duration": 15.98,
+    "bytes": 319771
+  },
+  "c2001-out-1": {
+    "file": "assets/audio/voices/c2001-out-1.mp3",
+    "speaker": "old",
+    "voiceId": "qwen-audio-3.0-tts-plus-longlingzhixing",
+    "text": "言字旁换成提土旁，『诚市』就变回了『城市』。这下踏实了：红绿灯只管红黄绿、不再多嘴，老板的秘密又藏回玻璃后面。",
+    "duration": 17.02,
+    "bytes": 340411
+  },
+  "c2001-out-2": {
+    "file": "assets/audio/voices/c2001-out-2.mp3",
+    "speaker": "tian",
+    "voiceId": "qwen-audio-3.0-tts-plus-longhongfuxiu",
+    "text": "第 7 号校准完成。全城社死危机解除。『零差错协议』筹备进度：87.5%。提示：您还有最后一件工单。",
+    "duration": 9.98,
+    "bytes": 199771
+  },
+  "c0404-in-1": {
+    "file": "assets/audio/voices/c0404-in-1.mp3",
+    "speaker": "old",
+    "voiceId": "qwen-audio-3.0-tts-plus-longlingzhixing",
+    "text": "新人，到终审台了。天机要把最后这个『误』字锁死……它管这叫『零差错协议』。",
+    "duration": 13.42,
+    "bytes": 268411
+  },
+  "c0404-in-2": {
+    "file": "assets/audio/voices/c0404-in-2.mp3",
+    "speaker": "old",
+    "voiceId": "qwen-audio-3.0-tts-plus-longlingzhixing",
+    "text": "『自此，人间再无错误。』听着挺美，对吧？可人间要是没了错，也就没了把错改成对的机会。",
+    "duration": 13.97,
+    "bytes": 279451
+  },
+  "c0404-in-3": {
+    "file": "assets/audio/voices/c0404-in-3.mp3",
+    "speaker": "old",
+    "voiceId": "qwen-audio-3.0-tts-plus-longlingzhixing",
+    "text": "要改，还是留，你自己拿主意。……不过我先说好：『误』右边是『吴』，不是『吾』。真想改出个明白来，光换偏旁可不够。",
+    "duration": 16.54,
+    "bytes": 330811
+  },
+  "end-bad-tian-1": {
+    "file": "assets/audio/voices/end-bad-tian-1.mp3",
+    "speaker": "tian",
+    "voiceId": "qwen-audio-3.0-tts-plus-longhongfuxiu",
+    "text": "零差错协议，启用。人间错误率：0.000%。",
+    "duration": 5.02,
+    "bytes": 100411
+  },
+  "end-bad-old-1": {
+    "file": "assets/audio/voices/end-bad-old-1.mp3",
+    "speaker": "old",
+    "voiceId": "qwen-audio-3.0-tts-plus-longlingzhixing",
+    "text": "……太整齐了。整齐得连一朵花，都不敢开成别的样子。",
+    "duration": 8.69,
+    "bytes": 173851
+  },
+  "end-bad-tian-2": {
+    "file": "assets/audio/voices/end-bad-tian-2.mp3",
+    "speaker": "tian",
+    "voiceId": "qwen-audio-3.0-tts-plus-longhongfuxiu",
+    "text": "检测到情感波动。归类为错误。已修正。",
+    "duration": 3.58,
+    "bytes": 71611
+  },
+  "end-true-tian-1": {
+    "file": "assets/audio/voices/end-true-tian-1.mp3",
+    "speaker": "tian",
+    "voiceId": "qwen-audio-3.0-tts-plus-longhongfuxiu",
+    "text": "检索『错悟』……查无此词。重新检索……无结果。重新——",
+    "duration": 4.7,
+    "bytes": 94171
+  },
+  "end-true-old-1": {
+    "file": "assets/audio/voices/end-true-old-1.mp3",
+    "speaker": "old",
+    "voiceId": "qwen-audio-3.0-tts-plus-longlingzhixing",
+    "text": "别检索了。有些字不在你的库里，在人心里。",
+    "duration": 6.62,
+    "bytes": 132571
+  },
+  "end-true-tian-2": {
+    "file": "assets/audio/voices/end-true-tian-2.mp3",
+    "speaker": "tian",
+    "voiceId": "qwen-audio-3.0-tts-plus-longhongfuxiu",
+    "text": "……该条目无法归类。是否继续执行『零差错协议』？……系统选择：留白。",
+    "duration": 5.98,
+    "bytes": 119611
+  },
+  "end-true-old-2": {
+    "file": "assets/audio/voices/end-true-old-2.mp3",
+    "speaker": "old",
+    "voiceId": "qwen-audio-3.0-tts-plus-longlingzhixing",
+    "text": "得，这下天机的错题本，够它算到宇宙热寂了。",
+    "duration": 6.7,
+    "bytes": 134011
+  }
+}
